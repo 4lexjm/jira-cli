@@ -35,7 +35,7 @@ an agent skill — but is equally useful for humans in the terminal.
 |----------|---------|
 | macOS / Linux (Homebrew) | `brew install atlassian/tap/jira-cli` |
 | Go | `go install github.com/atlassian/jira-cli/cmd/jira@latest` |
-| Binary | Download from [GitHub Releases](https://github.com/atlassian/jira-cli/releases) |
+| Binary | Download from [GitHub Releases](https://github.com/4lexjm/jira-cli/releases) |
 
 ---
 
@@ -298,8 +298,8 @@ JIRA_HTTP_DEBUG=1 jira issue view MYPROJ-42
 
 ## Support
 
-- **Questions / Ideas**: File an [issue](https://github.com/atlassian/jira-cli/issues/new?template=feature_request.md)
-- **Bug Reports**: File an [issue](https://github.com/atlassian/jira-cli/issues/new?template=bug_report.md)
+- **Questions / Ideas**: File an [issue](https://github.com/4lexjm/jira-cli/issues/new?template=feature_request.md)
+- **Bug Reports**: File an [issue](https://github.com/4lexjm/jira-cli/issues/new?template=bug_report.md)
 
 ## License
 

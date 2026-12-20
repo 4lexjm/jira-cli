@@ -10,7 +10,10 @@
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 
-Send a report to security@example.com with:
+Report security issues privately via a GitHub security advisory:
+https://github.com/4lexjm/jira-cli/security/advisories/new
+
+When reporting, please provide:
 - A description of the vulnerability
 - Steps to reproduce
 - Potential impact
