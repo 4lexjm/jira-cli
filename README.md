@@ -6,6 +6,7 @@ an agent skill — but is equally useful for humans in the terminal.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Go Report Card](https://goreportcard.com/badge/github.com/atlassian/jira-cli)](https://goreportcard.com/report/github.com/atlassian/jira-cli)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/4lexjm/jira-cli/badge)](https://scorecard.dev/viewer/?uri=github.com/4lexjm/jira-cli)
 
 ---
 
